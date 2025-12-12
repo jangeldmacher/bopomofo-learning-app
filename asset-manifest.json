@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/bopomofo-learning-app/static/css/main.beebf008.css",
-    "main.js": "/bopomofo-learning-app/static/js/main.8cc84313.js",
+    "main.js": "/bopomofo-learning-app/static/js/main.d270a2c0.js",
     "index.html": "/bopomofo-learning-app/index.html",
     "main.beebf008.css.map": "/bopomofo-learning-app/static/css/main.beebf008.css.map",
-    "main.8cc84313.js.map": "/bopomofo-learning-app/static/js/main.8cc84313.js.map"
+    "main.d270a2c0.js.map": "/bopomofo-learning-app/static/js/main.d270a2c0.js.map"
   },
   "entrypoints": [
     "static/css/main.beebf008.css",
-    "static/js/main.8cc84313.js"
+    "static/js/main.d270a2c0.js"
   ]
 }
